@@ -1,0 +1,1 @@
+Estos son los primeros bocetos para las interfaces gráficas de la aplicación.
